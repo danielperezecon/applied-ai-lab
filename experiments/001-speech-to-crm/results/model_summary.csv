@@ -1,0 +1,10 @@
+method,arm,n,expected,valid_json,valid_write_schema,exact_record,correct_fields,commercial_fields,all_commercial,company_correct
+strict,gemini,12,12,3,3,0,12,12,3,0
+strict,baseline,12,12,3,3,0,12,12,3,0
+strict,oracle,12,12,4,4,4,20,16,4,4
+unwrap,gemini,12,12,12,12,1,49,48,12,1
+unwrap,baseline,12,12,12,12,1,48,47,11,1
+unwrap,oracle,12,12,12,12,12,60,48,12,12
+native,gemini,12,12,12,12,1,49,48,12,1
+native,baseline,12,12,12,12,1,48,47,11,1
+native,oracle,12,12,12,12,12,60,48,12,12

@@ -1,0 +1,12 @@
+id,status,reason,correct_write
+missing,review,missing account context,
+ambiguous,review,ambiguous account context,
+unknown,review,unknown account context,
+conflict,review,conflicting registered account,
+malformed,review,malformed JSON,
+invalid,review,invalid seats,
+inconsistent,review,date requires a commitment,
+plausible-wrong,written,trusted booking account,False
+repeated,written,trusted booking account,True
+repeated-again,duplicate,same event and payload,
+different-replay,review,event ID reused with different input,

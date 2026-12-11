@@ -1,0 +1,305 @@
+id,arm,status,transcript,record_json,asr_seconds,extraction_seconds,asr_cost_eur,extraction_cost_eur,notes
+01,baseline,ok,"The company is Valora Labs. They need 40 seats at a total budget of €12,000. We agreed to send the proposal on January 12, 2027.","{
+  ""company"": ""Valora Labs"",
+  ""seats"": 40,
+  ""budget_eur"": 12000,
+  ""commitment_date"": ""2027-01-12"",
+  ""commitment"": ""send proposal""
+}",0.974,0.716,,,raw/asr_01_baseline.json raw/extract_01_baseline.json
+01,gemini,ok,"The company is Velmore Labs. They need 40 seats at a total budget of 12,000 euros. We agreed to send the proposal on January 12, 2027.","{
+  ""company"": ""Velmore Labs"",
+  ""seats"": 40,
+  ""budget_eur"": 12000,
+  ""commitment_date"": ""2027-01-12"",
+  ""commitment"": ""send proposal""
+}",0.679,0.539,,,raw/asr_01_gemini.json raw/extract_01_gemini.json
+01,oracle,ok,"The company is Velmora Labs. They need forty seats at a total budget of twelve thousand euros. We agreed to send the proposal on January twelfth, twenty twenty-seven.","{
+  ""company"": ""Velmora Labs"",
+  ""seats"": 40,
+  ""budget_eur"": 12000,
+  ""commitment_date"": ""2027-01-12"",
+  ""commitment"": ""send proposal""
+}",,0.596,,,raw/extract_01_oracle.json
+02,baseline,ok,"This is a new opportunity with Normex Systems. They requested 15 seats and a budget of €5,000. We confirmed the demo on February 3rd, 2027.","{
+  ""company"": ""Normex Systems"",
+  ""seats"": 15,
+  ""budget_eur"": 5000,
+  ""commitment_date"": ""2027-02-03"",
+  ""commitment"": ""hold demo""
+}",0.888,0.951,,,raw/asr_02_baseline.json raw/extract_02_baseline.json
+02,gemini,extraction_failed,"This is a new opportunity with Normexa Systems. They requested 15 seats and a budget of 5,000 euros. We confirmed the demo on February 3rd, 2027.","```json
+{
+  ""company"": ""Normexa Systems"",
+  ""seats"": 15,
+  ""budget_eur"": 5000,
+  ""commitment_date"": ""2027-02-03"",
+  ""commitment"": ""hold demo""
+}
+```",0.734,0.578,,,raw/asr_02_gemini.json raw/extract_02_gemini.json
+02,oracle,extraction_failed,"This is a new opportunity with Norvexa Systems. They requested fifteen seats and a budget of five thousand euros. We confirmed a demo on February third, twenty twenty-seven.","```json
+{
+  ""company"": ""Norvexa Systems"",
+  ""seats"": 15,
+  ""budget_eur"": 5000,
+  ""commitment_date"": ""2027-02-03"",
+  ""commitment"": ""hold demo""
+}
+```",,0.843,,,raw/extract_02_oracle.json
+03,baseline,extraction_failed,"Our brand overworks. The requirement is 60 seats. The total budget is 18,000 euros. We agreed to send the contract on March 9th, 2027.","```json
+{
+  ""company"": null,
+  ""seats"": 60,
+  ""budget_eur"": 18000,
+  ""commitment_date"": ""2027-03-09"",
+  ""commitment"": ""send contract""
+}
+```",1.118,0.614,,,raw/asr_03_baseline.json raw/extract_03_baseline.json
+03,gemini,extraction_failed,"For window works, the requirement is 60 seats. The total budget is 18,000 euros. We agreed to send the contract on March 9th, 2027.","```json
+{
+  ""company"": null,
+  ""seats"": 60,
+  ""budget_eur"": 18000,
+  ""commitment_date"": ""2027-03-09"",
+  ""commitment"": ""send contract""
+}
+```",1.449,0.95,,,raw/asr_03_gemini.json raw/extract_03_gemini.json
+03,oracle,ok,"For Brindlevo Works, the requirement is sixty seats. The total budget is eighteen thousand euros. We agreed to send the contract on March ninth, twenty twenty-seven.","{
+  ""company"": ""Brindlevo Works"",
+  ""seats"": 60,
+  ""budget_eur"": 18000,
+  ""commitment_date"": ""2027-03-09"",
+  ""commitment"": ""send contract""
+}",,5.068,,,raw/extract_03_oracle.json
+04,baseline,extraction_failed,"Our contact at Kelmora Studio requested eight seats with a budget of €2,000. They confirmed a follow-up call on April 21st, 2027.","```json
+{
+  ""company"": ""Kelmora Studio"",
+  ""seats"": 8,
+  ""budget_eur"": 2000,
+  ""commitment_date"": ""2027-04-21"",
+  ""commitment"": ""hold follow-up call""
+}
+```",0.678,0.762,,,raw/asr_04_baseline.json raw/extract_04_baseline.json
+04,gemini,extraction_failed,"Our contact at Kelmora Studio requested eight seats with a budget of 2,000 euros. They confirmed a follow-up call on April 21st, 2027.","```json
+{
+  ""company"": ""Kelmora Studio"",
+  ""seats"": 8,
+  ""budget_eur"": 2000,
+  ""commitment_date"": ""2027-04-21"",
+  ""commitment"": ""hold follow-up call""
+}
+```",0.634,0.604,,,raw/asr_04_gemini.json raw/extract_04_gemini.json
+04,oracle,extraction_failed,"Our contact at Kelmora Studio requested eight seats with a budget of two thousand euros. They confirmed a follow-up call on April twenty-first, twenty twenty-seven.","```json
+{
+  ""company"": ""Kelmora Studio"",
+  ""seats"": 8,
+  ""budget_eur"": 2000,
+  ""commitment_date"": ""2027-04-21"",
+  ""commitment"": ""hold follow-up call""
+}
+```",,0.663,,,raw/extract_04_oracle.json
+05,baseline,extraction_failed,"The company is having a digital. They want 50 seats, sorry, 15 seats. Their budget is 16,000 euros. We agreed to send a proposal on January 19th, 2027.","```json
+{
+  ""company"": ""digital"",
+  ""seats"": 15,
+  ""budget_eur"": 16000,
+  ""commitment_date"": ""2027-01-19"",
+  ""commitment"": ""send proposal""
+}
+```",0.941,6.698,,,raw/asr_05_baseline.json raw/extract_05_baseline.json
+05,gemini,extraction_failed,"The company is Aventur Digital. They want 15 seats. Their budget is 16,000 euros. We agreed to send a proposal on January 19th, 2027.","```json
+{
+  ""company"": ""Aventur Digital"",
+  ""seats"": 15,
+  ""budget_eur"": 16000,
+  ""commitment_date"": ""2027-01-19"",
+  ""commitment"": ""send proposal""
+}
+```",0.622,2.639,,,raw/asr_05_gemini.json raw/extract_05_gemini.json
+05,oracle,extraction_failed,"The company is Avenqor Digital. They want fifty seats, sorry, fifteen seats. Their budget is sixteen thousand euros. We agreed to send a proposal on January nineteenth, twenty twenty-seven.","```json
+{
+  ""company"": ""Avenqor Digital"",
+  ""seats"": 15,
+  ""budget_eur"": 16000,
+  ""commitment_date"": ""2027-01-19"",
+  ""commitment"": ""send proposal""
+}
+```",,1.357,,,raw/extract_05_oracle.json
+06,baseline,extraction_failed,"For Tyro Analytics, they need 30 seats. I said 13,000 euros earlier, but the confirmed budget is 30,000 euros. The demo is booked for February 16th, 2027.","```json
+{
+  ""company"": ""Tyro Analytics"",
+  ""seats"": 30,
+  ""budget_eur"": 30000,
+  ""commitment_date"": ""2027-02-16"",
+  ""commitment"": ""hold demo""
+}
+```",0.935,0.61,,,raw/asr_06_baseline.json raw/extract_06_baseline.json
+06,gemini,extraction_failed,"For Tyburno Analytics, they need 30 seats. I said 13,000 euros earlier, but the confirmed budget is 30,000 euros. The demo is booked for February 16th, 2027.","```json
+{
+  ""company"": ""Tyburno Analytics"",
+  ""seats"": 30,
+  ""budget_eur"": 30000,
+  ""commitment_date"": ""2027-02-16"",
+  ""commitment"": ""hold demo""
+}
+```",0.566,0.528,,,raw/asr_06_gemini.json raw/extract_06_gemini.json
+06,oracle,ok,"For Tiverno Analytics, they need thirty seats. I said thirteen thousand euros earlier, but the confirmed budget is thirty thousand euros. The demo is booked for February sixteenth, twenty twenty-seven.","{
+  ""company"": ""Tiverno Analytics"",
+  ""seats"": 30,
+  ""budget_eur"": 30000,
+  ""commitment_date"": ""2027-02-16"",
+  ""commitment"": ""hold demo""
+}",,0.519,,,raw/extract_06_oracle.json
+07,baseline,ok,"The company is Sylventa Forge. They need 22 seats at €7,000. We were going to send the contract on March 4th but agreed to send it on March 14th, 2027.","{
+  ""company"": ""Sylventa Forge"",
+  ""seats"": 22,
+  ""budget_eur"": 7000,
+  ""commitment_date"": ""2027-03-14"",
+  ""commitment"": ""send contract""
+}",0.77,0.553,,,raw/asr_07_baseline.json raw/extract_07_baseline.json
+07,gemini,ok,"The company is Silventa Forge. They need 22 seats at 7,000 euros. We were going to send the contract on March 4th but agreed to send it on March 14th, 2027.","{
+  ""company"": ""Silventa Forge"",
+  ""seats"": 22,
+  ""budget_eur"": 7000,
+  ""commitment_date"": ""2027-03-14"",
+  ""commitment"": ""send contract""
+}",0.593,0.57,,,raw/asr_07_gemini.json raw/extract_07_gemini.json
+07,oracle,extraction_failed,"The company is Solvanta Forge. They need twenty-two seats at seven thousand euros. We were going to send the contract on March fourth, but agreed to send it on March fourteenth, twenty twenty-seven.","```json
+{
+  ""company"": ""Solvanta Forge"",
+  ""seats"": 22,
+  ""budget_eur"": 7000,
+  ""commitment_date"": ""2027-03-14"",
+  ""commitment"": ""send contract""
+}
+```",,1.098,,,raw/extract_07_oracle.json
+08,baseline,extraction_failed,"Next Level Group wants four-door seats with a budget of €9,000. We discussed sending a proposal but instead agreed to hold a follow-up call on April 8, 2027.","```json
+{
+  ""company"": ""Next Level Group"",
+  ""seats"": null,
+  ""budget_eur"": 9000,
+  ""commitment_date"": ""2027-04-08"",
+  ""commitment"": ""hold follow-up call""
+}
+```",0.962,1.192,,,raw/asr_08_baseline.json raw/extract_08_baseline.json
+08,gemini,extraction_failed,"The Excel group wants 44 seats with a budget of 9,000 euros. We discussed sending a proposal but instead agreed to hold a follow-up call on April 8th, 2027.","```json
+{
+  ""company"": ""The Excel group"",
+  ""seats"": 44,
+  ""budget_eur"": 9000,
+  ""commitment_date"": ""2027-04-08"",
+  ""commitment"": ""hold follow-up call""
+}
+```",0.599,0.574,,,raw/asr_08_gemini.json raw/extract_08_gemini.json
+08,oracle,extraction_failed,"Nexavelle Group wants forty-four seats with a budget of nine thousand euros. We discussed sending a proposal, but instead agreed to hold a follow-up call on April eighth, twenty twenty-seven.","```json
+{
+  ""company"": ""Nexavelle Group"",
+  ""seats"": 44,
+  ""budget_eur"": 9000,
+  ""commitment_date"": ""2027-04-08"",
+  ""commitment"": ""hold follow-up call""
+}
+```",,1.41,,,raw/extract_08_oracle.json
+09,baseline,extraction_failed,"Our balloon tent can seat for 70 seats. They have not confirmed a budget. A demo on January 22nd, 2027 was suggested but nothing was agreed.","```json
+{
+  ""company"": null,
+  ""seats"": 70,
+  ""budget_eur"": null,
+  ""commitment_date"": null,
+  ""commitment"": null
+}
+```",0.856,0.644,,,raw/asr_09_baseline.json raw/extract_09_baseline.json
+09,gemini,extraction_failed,"Our balloon tech asked for 70 seats. They have not confirmed the budget. A demo on January 22nd, 2027 was suggested, but nothing was agreed.","```json
+{
+  ""company"": null,
+  ""seats"": 70,
+  ""budget_eur"": null,
+  ""commitment_date"": null,
+  ""commitment"": null
+}
+```",0.712,6.704,,,raw/asr_09_gemini.json raw/extract_09_gemini.json
+09,oracle,extraction_failed,"Orbelune Tech asked for seventy seats. They have not confirmed a budget. A demo on January twenty-second, twenty twenty-seven was suggested, but nothing was agreed.","```json
+{
+  ""company"": ""Orbelune Tech"",
+  ""seats"": 70,
+  ""budget_eur"": null,
+  ""commitment_date"": null,
+  ""commitment"": null
+}
+```",,5.507,,,raw/extract_09_oracle.json
+10,baseline,extraction_failed,"The company is Revora Cloud. They have a confirmed budget of €11,000, but the seat count is unknown. We agreed to send the proposal on February 9th, 2027.","```json
+{
+  ""company"": ""Revora Cloud"",
+  ""seats"": null,
+  ""budget_eur"": 11000,
+  ""commitment_date"": ""2027-02-09"",
+  ""commitment"": ""send proposal""
+}
+```",0.903,0.784,,,raw/asr_10_baseline.json raw/extract_10_baseline.json
+10,gemini,extraction_failed,"The company is Brevorkloud. They have a confirmed budget of 11,000 euros, but the seat count is unknown. We agreed to send the proposal on February 9th, 2027.","```json
+{
+  ""company"": ""Brevorkloud"",
+  ""seats"": null,
+  ""budget_eur"": 11000,
+  ""commitment_date"": ""2027-02-09"",
+  ""commitment"": ""send proposal""
+}
+```",0.54,0.456,,,raw/asr_10_gemini.json raw/extract_10_gemini.json
+10,oracle,extraction_failed,"The company is Drevora Cloud. They have a confirmed budget of eleven thousand euros, but the seat count is unknown. We agreed to send the proposal on February ninth, twenty twenty-seven.","```json
+{
+  ""company"": ""Drevora Cloud"",
+  ""seats"": null,
+  ""budget_eur"": 11000,
+  ""commitment_date"": ""2027-02-09"",
+  ""commitment"": ""send proposal""
+}
+```",,0.63,,,raw/extract_10_oracle.json
+11,baseline,extraction_failed,"For wedding services, the requirement is 12 seats and the budget is €4,000. We agreed to send a contract, but we have not agreed a date.","```json
+{
+  ""company"": null,
+  ""seats"": 12,
+  ""budget_eur"": 4000,
+  ""commitment_date"": null,
+  ""commitment"": ""send contract""
+}
+```",0.85,0.578,,,raw/asr_11_baseline.json raw/extract_11_baseline.json
+11,gemini,ok,"For when this services, the requirement is 12 seats and the budget is 4,000 euros. We agreed to send a contract, but we have not agreed a date.","{
+  ""company"": null,
+  ""seats"": 12,
+  ""budget_eur"": 4000,
+  ""commitment_date"": null,
+  ""commitment"": ""send contract""
+}",0.528,1.012,,,raw/asr_11_gemini.json raw/extract_11_gemini.json
+11,oracle,ok,"For Quenlith Services, the requirement is twelve seats and the budget is four thousand euros. We agreed to send a contract, but we have not agreed a date.","{
+  ""company"": ""Quenlith Services"",
+  ""seats"": 12,
+  ""budget_eur"": 4000,
+  ""commitment_date"": null,
+  ""commitment"": ""send contract""
+}",,1.905,,,raw/extract_11_oracle.json
+12,baseline,extraction_failed,"The company is Envoria Partners. They mentioned perhaps 50 seats and perhaps 20,000 euros, but neither was confirmed. They declined to commit to a demo or follow-up date.","```json
+{
+  ""company"": ""Envoria Partners"",
+  ""seats"": null,
+  ""budget_eur"": null,
+  ""commitment_date"": null,
+  ""commitment"": null
+}
+```",0.77,0.535,,,raw/asr_12_baseline.json raw/extract_12_baseline.json
+12,gemini,extraction_failed,"The company is Zenvoire Partners. They mentioned perhaps 50 seats and perhaps 20,000 euros, but neither was confirmed. They declined to commit to a demo or follow-up date.","```json
+{
+  ""company"": ""Zenvoire Partners"",
+  ""seats"": null,
+  ""budget_eur"": null,
+  ""commitment_date"": null,
+  ""commitment"": null
+}
+```",0.53,0.606,,,raw/asr_12_gemini.json raw/extract_12_gemini.json
+12,oracle,extraction_failed,"The company is Zenvoria Partners. They mentioned perhaps fifty seats and perhaps twenty thousand euros, but neither was confirmed. They declined to commit to a demo or follow-up date.","```json
+{
+  ""company"": ""Zenvoria Partners"",
+  ""seats"": null,
+  ""budget_eur"": null,
+  ""commitment_date"": null,
+  ""commitment"": null
+}
+```",,0.657,,,raw/extract_12_oracle.json

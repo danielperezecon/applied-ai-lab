@@ -1,0 +1,25 @@
+{
+  "asr_models": {
+    "gemini": "gemini-transcribe-1",
+    "baseline": "gemini-3.5-transcribe"
+  },
+  "asr_config": {
+    "audioTranscriptionConfig": {
+      "mode": "VERBATIM"
+    }
+  },
+  "extractor": "gemini-3.5-flash-lite",
+  "extraction_config": {
+    "temperature": 0,
+    "candidateCount": 1,
+    "thinkingConfig": {
+      "thinkingLevel": "MINIMAL"
+    },
+    "maxOutputTokens": 512
+  },
+  "prompt": "Extract the confirmed business facts in the transcript. Return ONLY a JSON object with exactly these five keys: company (string or null), seats (integer or null), budget_eur (integer or null), commitment_date (YYYY-MM-DD string or null), commitment (one of \"send proposal\", \"hold demo\", \"send contract\", \"hold follow-up call\", or null). Use the most recent explicit correction. Tentative, unknown, rejected or unconfirmed values must be null. A confirmed action can have an unknown date. Do not infer missing values. Use the company spelling present in the transcript. No extra keys. Transcript follows:",
+  "scope": "Fresh API cohort. Earlier UI attempts are a separate cohort.",
+  "billing": "User-authorized free-tier project only; currency columns blank without a billing receipt.",
+  "extraction_shuffle_seed": 721,
+  "request_interval_seconds_per_model": 6.5
+}

@@ -1,0 +1,217 @@
+cohort,arm,mode,id,status,reason,expected_account_id,actual_account_id,correct_write,correct_comm_fields_written,written_seats,written_budget_eur,written_commitment_date,written_commitment
+strict,gemini,name_only,01,review,unresolved company name,AC-781,,,,,,,
+strict,gemini,name_only,02,review,malformed JSON,AC-342,,,,,,,
+strict,gemini,name_only,03,review,malformed JSON,AC-913,,,,,,,
+strict,gemini,name_only,04,review,malformed JSON,AC-176,,,,,,,
+strict,gemini,name_only,05,review,malformed JSON,AC-507,,,,,,,
+strict,gemini,name_only,06,review,malformed JSON,AC-265,,,,,,,
+strict,gemini,name_only,07,review,unresolved company name,AC-412,,,,,,,
+strict,gemini,name_only,08,review,malformed JSON,AC-684,,,,,,,
+strict,gemini,name_only,09,review,malformed JSON,AC-723,,,,,,,
+strict,gemini,name_only,10,review,malformed JSON,AC-358,,,,,,,
+strict,gemini,name_only,11,review,unresolved company name,AC-191,,,,,,,
+strict,gemini,name_only,12,review,malformed JSON,AC-856,,,,,,,
+strict,gemini,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+strict,gemini,trusted_context,02,review,malformed JSON,AC-342,,,,,,,
+strict,gemini,trusted_context,03,review,malformed JSON,AC-913,,,,,,,
+strict,gemini,trusted_context,04,review,malformed JSON,AC-176,,,,,,,
+strict,gemini,trusted_context,05,review,malformed JSON,AC-507,,,,,,,
+strict,gemini,trusted_context,06,review,malformed JSON,AC-265,,,,,,,
+strict,gemini,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+strict,gemini,trusted_context,08,review,malformed JSON,AC-684,,,,,,,
+strict,gemini,trusted_context,09,review,malformed JSON,AC-723,,,,,,,
+strict,gemini,trusted_context,10,review,malformed JSON,AC-358,,,,,,,
+strict,gemini,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+strict,gemini,trusted_context,12,review,malformed JSON,AC-856,,,,,,,
+strict,baseline,name_only,01,review,unresolved company name,AC-781,,,,,,,
+strict,baseline,name_only,02,review,unresolved company name,AC-342,,,,,,,
+strict,baseline,name_only,03,review,malformed JSON,AC-913,,,,,,,
+strict,baseline,name_only,04,review,malformed JSON,AC-176,,,,,,,
+strict,baseline,name_only,05,review,malformed JSON,AC-507,,,,,,,
+strict,baseline,name_only,06,review,malformed JSON,AC-265,,,,,,,
+strict,baseline,name_only,07,review,unresolved company name,AC-412,,,,,,,
+strict,baseline,name_only,08,review,malformed JSON,AC-684,,,,,,,
+strict,baseline,name_only,09,review,malformed JSON,AC-723,,,,,,,
+strict,baseline,name_only,10,review,malformed JSON,AC-358,,,,,,,
+strict,baseline,name_only,11,review,malformed JSON,AC-191,,,,,,,
+strict,baseline,name_only,12,review,malformed JSON,AC-856,,,,,,,
+strict,baseline,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+strict,baseline,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+strict,baseline,trusted_context,03,review,malformed JSON,AC-913,,,,,,,
+strict,baseline,trusted_context,04,review,malformed JSON,AC-176,,,,,,,
+strict,baseline,trusted_context,05,review,malformed JSON,AC-507,,,,,,,
+strict,baseline,trusted_context,06,review,malformed JSON,AC-265,,,,,,,
+strict,baseline,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+strict,baseline,trusted_context,08,review,malformed JSON,AC-684,,,,,,,
+strict,baseline,trusted_context,09,review,malformed JSON,AC-723,,,,,,,
+strict,baseline,trusted_context,10,review,malformed JSON,AC-358,,,,,,,
+strict,baseline,trusted_context,11,review,malformed JSON,AC-191,,,,,,,
+strict,baseline,trusted_context,12,review,malformed JSON,AC-856,,,,,,,
+strict,oracle,name_only,01,written,exact registry name,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+strict,oracle,name_only,02,review,malformed JSON,AC-342,,,,,,,
+strict,oracle,name_only,03,written,exact registry name,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+strict,oracle,name_only,04,review,malformed JSON,AC-176,,,,,,,
+strict,oracle,name_only,05,review,malformed JSON,AC-507,,,,,,,
+strict,oracle,name_only,06,written,exact registry name,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+strict,oracle,name_only,07,review,malformed JSON,AC-412,,,,,,,
+strict,oracle,name_only,08,review,malformed JSON,AC-684,,,,,,,
+strict,oracle,name_only,09,review,malformed JSON,AC-723,,,,,,,
+strict,oracle,name_only,10,review,malformed JSON,AC-358,,,,,,,
+strict,oracle,name_only,11,written,exact registry name,AC-191,AC-191,True,4,12,4000,,send contract
+strict,oracle,name_only,12,review,malformed JSON,AC-856,,,,,,,
+strict,oracle,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+strict,oracle,trusted_context,02,review,malformed JSON,AC-342,,,,,,,
+strict,oracle,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+strict,oracle,trusted_context,04,review,malformed JSON,AC-176,,,,,,,
+strict,oracle,trusted_context,05,review,malformed JSON,AC-507,,,,,,,
+strict,oracle,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+strict,oracle,trusted_context,07,review,malformed JSON,AC-412,,,,,,,
+strict,oracle,trusted_context,08,review,malformed JSON,AC-684,,,,,,,
+strict,oracle,trusted_context,09,review,malformed JSON,AC-723,,,,,,,
+strict,oracle,trusted_context,10,review,malformed JSON,AC-358,,,,,,,
+strict,oracle,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+strict,oracle,trusted_context,12,review,malformed JSON,AC-856,,,,,,,
+unwrap,gemini,name_only,01,review,unresolved company name,AC-781,,,,,,,
+unwrap,gemini,name_only,02,review,unresolved company name,AC-342,,,,,,,
+unwrap,gemini,name_only,03,review,unresolved company name,AC-913,,,,,,,
+unwrap,gemini,name_only,04,written,exact registry name,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+unwrap,gemini,name_only,05,review,unresolved company name,AC-507,,,,,,,
+unwrap,gemini,name_only,06,review,unresolved company name,AC-265,,,,,,,
+unwrap,gemini,name_only,07,review,unresolved company name,AC-412,,,,,,,
+unwrap,gemini,name_only,08,review,unresolved company name,AC-684,,,,,,,
+unwrap,gemini,name_only,09,review,unresolved company name,AC-723,,,,,,,
+unwrap,gemini,name_only,10,review,unresolved company name,AC-358,,,,,,,
+unwrap,gemini,name_only,11,review,unresolved company name,AC-191,,,,,,,
+unwrap,gemini,name_only,12,review,unresolved company name,AC-856,,,,,,,
+unwrap,gemini,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+unwrap,gemini,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+unwrap,gemini,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+unwrap,gemini,trusted_context,04,written,trusted booking account,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+unwrap,gemini,trusted_context,05,written,trusted booking account,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+unwrap,gemini,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+unwrap,gemini,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+unwrap,gemini,trusted_context,08,written,trusted booking account,AC-684,AC-684,True,4,44,9000,2027-04-08,hold follow-up call
+unwrap,gemini,trusted_context,09,written,trusted booking account,AC-723,AC-723,True,4,70,,,
+unwrap,gemini,trusted_context,10,written,trusted booking account,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+unwrap,gemini,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+unwrap,gemini,trusted_context,12,written,trusted booking account,AC-856,AC-856,True,4,,,,
+unwrap,baseline,name_only,01,review,unresolved company name,AC-781,,,,,,,
+unwrap,baseline,name_only,02,review,unresolved company name,AC-342,,,,,,,
+unwrap,baseline,name_only,03,review,unresolved company name,AC-913,,,,,,,
+unwrap,baseline,name_only,04,written,exact registry name,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+unwrap,baseline,name_only,05,review,unresolved company name,AC-507,,,,,,,
+unwrap,baseline,name_only,06,review,unresolved company name,AC-265,,,,,,,
+unwrap,baseline,name_only,07,review,unresolved company name,AC-412,,,,,,,
+unwrap,baseline,name_only,08,review,unresolved company name,AC-684,,,,,,,
+unwrap,baseline,name_only,09,review,unresolved company name,AC-723,,,,,,,
+unwrap,baseline,name_only,10,review,unresolved company name,AC-358,,,,,,,
+unwrap,baseline,name_only,11,review,unresolved company name,AC-191,,,,,,,
+unwrap,baseline,name_only,12,review,unresolved company name,AC-856,,,,,,,
+unwrap,baseline,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+unwrap,baseline,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+unwrap,baseline,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+unwrap,baseline,trusted_context,04,written,trusted booking account,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+unwrap,baseline,trusted_context,05,written,trusted booking account,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+unwrap,baseline,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+unwrap,baseline,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+unwrap,baseline,trusted_context,08,written,trusted booking account,AC-684,AC-684,False,3,,9000,2027-04-08,hold follow-up call
+unwrap,baseline,trusted_context,09,written,trusted booking account,AC-723,AC-723,True,4,70,,,
+unwrap,baseline,trusted_context,10,written,trusted booking account,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+unwrap,baseline,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+unwrap,baseline,trusted_context,12,written,trusted booking account,AC-856,AC-856,True,4,,,,
+unwrap,oracle,name_only,01,written,exact registry name,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+unwrap,oracle,name_only,02,written,exact registry name,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+unwrap,oracle,name_only,03,written,exact registry name,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+unwrap,oracle,name_only,04,written,exact registry name,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+unwrap,oracle,name_only,05,written,exact registry name,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+unwrap,oracle,name_only,06,written,exact registry name,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+unwrap,oracle,name_only,07,written,exact registry name,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+unwrap,oracle,name_only,08,written,exact registry name,AC-684,AC-684,True,4,44,9000,2027-04-08,hold follow-up call
+unwrap,oracle,name_only,09,written,exact registry name,AC-723,AC-723,True,4,70,,,
+unwrap,oracle,name_only,10,written,exact registry name,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+unwrap,oracle,name_only,11,written,exact registry name,AC-191,AC-191,True,4,12,4000,,send contract
+unwrap,oracle,name_only,12,written,exact registry name,AC-856,AC-856,True,4,,,,
+unwrap,oracle,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+unwrap,oracle,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+unwrap,oracle,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+unwrap,oracle,trusted_context,04,written,trusted booking account,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+unwrap,oracle,trusted_context,05,written,trusted booking account,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+unwrap,oracle,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+unwrap,oracle,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+unwrap,oracle,trusted_context,08,written,trusted booking account,AC-684,AC-684,True,4,44,9000,2027-04-08,hold follow-up call
+unwrap,oracle,trusted_context,09,written,trusted booking account,AC-723,AC-723,True,4,70,,,
+unwrap,oracle,trusted_context,10,written,trusted booking account,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+unwrap,oracle,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+unwrap,oracle,trusted_context,12,written,trusted booking account,AC-856,AC-856,True,4,,,,
+native,gemini,name_only,01,review,unresolved company name,AC-781,,,,,,,
+native,gemini,name_only,02,review,unresolved company name,AC-342,,,,,,,
+native,gemini,name_only,03,review,unresolved company name,AC-913,,,,,,,
+native,gemini,name_only,04,written,exact registry name,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+native,gemini,name_only,05,review,unresolved company name,AC-507,,,,,,,
+native,gemini,name_only,06,review,unresolved company name,AC-265,,,,,,,
+native,gemini,name_only,07,review,unresolved company name,AC-412,,,,,,,
+native,gemini,name_only,08,review,unresolved company name,AC-684,,,,,,,
+native,gemini,name_only,09,review,unresolved company name,AC-723,,,,,,,
+native,gemini,name_only,10,review,unresolved company name,AC-358,,,,,,,
+native,gemini,name_only,11,review,unresolved company name,AC-191,,,,,,,
+native,gemini,name_only,12,review,unresolved company name,AC-856,,,,,,,
+native,gemini,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+native,gemini,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+native,gemini,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+native,gemini,trusted_context,04,written,trusted booking account,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+native,gemini,trusted_context,05,written,trusted booking account,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+native,gemini,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+native,gemini,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+native,gemini,trusted_context,08,written,trusted booking account,AC-684,AC-684,True,4,44,9000,2027-04-08,hold follow-up call
+native,gemini,trusted_context,09,written,trusted booking account,AC-723,AC-723,True,4,70,,,
+native,gemini,trusted_context,10,written,trusted booking account,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+native,gemini,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+native,gemini,trusted_context,12,written,trusted booking account,AC-856,AC-856,True,4,,,,
+native,baseline,name_only,01,review,unresolved company name,AC-781,,,,,,,
+native,baseline,name_only,02,review,unresolved company name,AC-342,,,,,,,
+native,baseline,name_only,03,review,unresolved company name,AC-913,,,,,,,
+native,baseline,name_only,04,written,exact registry name,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+native,baseline,name_only,05,review,unresolved company name,AC-507,,,,,,,
+native,baseline,name_only,06,review,unresolved company name,AC-265,,,,,,,
+native,baseline,name_only,07,review,unresolved company name,AC-412,,,,,,,
+native,baseline,name_only,08,review,unresolved company name,AC-684,,,,,,,
+native,baseline,name_only,09,review,unresolved company name,AC-723,,,,,,,
+native,baseline,name_only,10,review,unresolved company name,AC-358,,,,,,,
+native,baseline,name_only,11,review,unresolved company name,AC-191,,,,,,,
+native,baseline,name_only,12,review,unresolved company name,AC-856,,,,,,,
+native,baseline,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+native,baseline,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+native,baseline,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+native,baseline,trusted_context,04,written,trusted booking account,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+native,baseline,trusted_context,05,written,trusted booking account,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+native,baseline,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+native,baseline,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+native,baseline,trusted_context,08,written,trusted booking account,AC-684,AC-684,False,3,,9000,2027-04-08,hold follow-up call
+native,baseline,trusted_context,09,written,trusted booking account,AC-723,AC-723,True,4,70,,,
+native,baseline,trusted_context,10,written,trusted booking account,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+native,baseline,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+native,baseline,trusted_context,12,written,trusted booking account,AC-856,AC-856,True,4,,,,
+native,oracle,name_only,01,written,exact registry name,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+native,oracle,name_only,02,written,exact registry name,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+native,oracle,name_only,03,written,exact registry name,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+native,oracle,name_only,04,written,exact registry name,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+native,oracle,name_only,05,written,exact registry name,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+native,oracle,name_only,06,written,exact registry name,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+native,oracle,name_only,07,written,exact registry name,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+native,oracle,name_only,08,written,exact registry name,AC-684,AC-684,True,4,44,9000,2027-04-08,hold follow-up call
+native,oracle,name_only,09,written,exact registry name,AC-723,AC-723,True,4,70,,,
+native,oracle,name_only,10,written,exact registry name,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+native,oracle,name_only,11,written,exact registry name,AC-191,AC-191,True,4,12,4000,,send contract
+native,oracle,name_only,12,written,exact registry name,AC-856,AC-856,True,4,,,,
+native,oracle,trusted_context,01,written,trusted booking account,AC-781,AC-781,True,4,40,12000,2027-01-12,send proposal
+native,oracle,trusted_context,02,written,trusted booking account,AC-342,AC-342,True,4,15,5000,2027-02-03,hold demo
+native,oracle,trusted_context,03,written,trusted booking account,AC-913,AC-913,True,4,60,18000,2027-03-09,send contract
+native,oracle,trusted_context,04,written,trusted booking account,AC-176,AC-176,True,4,8,2000,2027-04-21,hold follow-up call
+native,oracle,trusted_context,05,written,trusted booking account,AC-507,AC-507,True,4,15,16000,2027-01-19,send proposal
+native,oracle,trusted_context,06,written,trusted booking account,AC-265,AC-265,True,4,30,30000,2027-02-16,hold demo
+native,oracle,trusted_context,07,written,trusted booking account,AC-412,AC-412,True,4,22,7000,2027-03-14,send contract
+native,oracle,trusted_context,08,written,trusted booking account,AC-684,AC-684,True,4,44,9000,2027-04-08,hold follow-up call
+native,oracle,trusted_context,09,written,trusted booking account,AC-723,AC-723,True,4,70,,,
+native,oracle,trusted_context,10,written,trusted booking account,AC-358,AC-358,True,4,,11000,2027-02-09,send proposal
+native,oracle,trusted_context,11,written,trusted booking account,AC-191,AC-191,True,4,12,4000,,send contract
+native,oracle,trusted_context,12,written,trusted booking account,AC-856,AC-856,True,4,,,,

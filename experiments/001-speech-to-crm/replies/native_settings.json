@@ -1,0 +1,71 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+  "generation_config": {
+    "temperature": 0,
+    "candidateCount": 1,
+    "thinkingConfig": {
+      "thinkingLevel": "MINIMAL"
+    },
+    "maxOutputTokens": 512,
+    "responseMimeType": "application/json",
+    "responseJsonSchema": {
+      "type": "object",
+      "properties": {
+        "company": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "seats": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "budget_eur": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "commitment_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "commitment": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "send proposal",
+                "hold demo",
+                "send contract",
+                "hold follow-up call"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "company",
+        "seats",
+        "budget_eur",
+        "commitment_date",
+        "commitment"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "input_count": 36,
+  "interval_seconds": 7,
+  "shuffle_seed": 721,
+  "retry_policy": "No retries",
+  "original_runs_sha256": "58ba80672fed16380c97e7a5a70c10b8c5a62e649d3e7d32796b836db708dc8b"
+}

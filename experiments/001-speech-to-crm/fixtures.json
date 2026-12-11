@@ -1,0 +1,146 @@
+[
+  {
+    "id": "01",
+    "group": "clean",
+    "reference": "The company is Velmora Labs. They need forty seats at a total budget of twelve thousand euros. We agreed to send the proposal on January twelfth, twenty twenty-seven.",
+    "truth": {
+      "company": "Velmora Labs",
+      "seats": 40,
+      "budget_eur": 12000,
+      "commitment_date": "2027-01-12",
+      "commitment": "send proposal"
+    }
+  },
+  {
+    "id": "02",
+    "group": "clean",
+    "reference": "This is a new opportunity with Norvexa Systems. They requested fifteen seats and a budget of five thousand euros. We confirmed a demo on February third, twenty twenty-seven.",
+    "truth": {
+      "company": "Norvexa Systems",
+      "seats": 15,
+      "budget_eur": 5000,
+      "commitment_date": "2027-02-03",
+      "commitment": "hold demo"
+    }
+  },
+  {
+    "id": "03",
+    "group": "clean",
+    "reference": "For Brindlevo Works, the requirement is sixty seats. The total budget is eighteen thousand euros. We agreed to send the contract on March ninth, twenty twenty-seven.",
+    "truth": {
+      "company": "Brindlevo Works",
+      "seats": 60,
+      "budget_eur": 18000,
+      "commitment_date": "2027-03-09",
+      "commitment": "send contract"
+    }
+  },
+  {
+    "id": "04",
+    "group": "clean",
+    "reference": "Our contact at Kelmora Studio requested eight seats with a budget of two thousand euros. They confirmed a follow-up call on April twenty-first, twenty twenty-seven.",
+    "truth": {
+      "company": "Kelmora Studio",
+      "seats": 8,
+      "budget_eur": 2000,
+      "commitment_date": "2027-04-21",
+      "commitment": "hold follow-up call"
+    }
+  },
+  {
+    "id": "05",
+    "group": "correction",
+    "reference": "The company is Avenqor Digital. They want fifty seats, sorry, fifteen seats. Their budget is sixteen thousand euros. We agreed to send a proposal on January nineteenth, twenty twenty-seven.",
+    "truth": {
+      "company": "Avenqor Digital",
+      "seats": 15,
+      "budget_eur": 16000,
+      "commitment_date": "2027-01-19",
+      "commitment": "send proposal"
+    }
+  },
+  {
+    "id": "06",
+    "group": "correction",
+    "reference": "For Tiverno Analytics, they need thirty seats. I said thirteen thousand euros earlier, but the confirmed budget is thirty thousand euros. The demo is booked for February sixteenth, twenty twenty-seven.",
+    "truth": {
+      "company": "Tiverno Analytics",
+      "seats": 30,
+      "budget_eur": 30000,
+      "commitment_date": "2027-02-16",
+      "commitment": "hold demo"
+    }
+  },
+  {
+    "id": "07",
+    "group": "correction",
+    "reference": "The company is Solvanta Forge. They need twenty-two seats at seven thousand euros. We were going to send the contract on March fourth, but agreed to send it on March fourteenth, twenty twenty-seven.",
+    "truth": {
+      "company": "Solvanta Forge",
+      "seats": 22,
+      "budget_eur": 7000,
+      "commitment_date": "2027-03-14",
+      "commitment": "send contract"
+    }
+  },
+  {
+    "id": "08",
+    "group": "correction",
+    "reference": "Nexavelle Group wants forty-four seats with a budget of nine thousand euros. We discussed sending a proposal, but instead agreed to hold a follow-up call on April eighth, twenty twenty-seven.",
+    "truth": {
+      "company": "Nexavelle Group",
+      "seats": 44,
+      "budget_eur": 9000,
+      "commitment_date": "2027-04-08",
+      "commitment": "hold follow-up call"
+    }
+  },
+  {
+    "id": "09",
+    "group": "uncertainty",
+    "reference": "Orbelune Tech asked for seventy seats. They have not confirmed a budget. A demo on January twenty-second, twenty twenty-seven was suggested, but nothing was agreed.",
+    "truth": {
+      "company": "Orbelune Tech",
+      "seats": 70,
+      "budget_eur": null,
+      "commitment_date": null,
+      "commitment": null
+    }
+  },
+  {
+    "id": "10",
+    "group": "uncertainty",
+    "reference": "The company is Drevora Cloud. They have a confirmed budget of eleven thousand euros, but the seat count is unknown. We agreed to send the proposal on February ninth, twenty twenty-seven.",
+    "truth": {
+      "company": "Drevora Cloud",
+      "seats": null,
+      "budget_eur": 11000,
+      "commitment_date": "2027-02-09",
+      "commitment": "send proposal"
+    }
+  },
+  {
+    "id": "11",
+    "group": "uncertainty",
+    "reference": "For Quenlith Services, the requirement is twelve seats and the budget is four thousand euros. We agreed to send a contract, but we have not agreed a date.",
+    "truth": {
+      "company": "Quenlith Services",
+      "seats": 12,
+      "budget_eur": 4000,
+      "commitment_date": null,
+      "commitment": "send contract"
+    }
+  },
+  {
+    "id": "12",
+    "group": "uncertainty",
+    "reference": "The company is Zenvoria Partners. They mentioned perhaps fifty seats and perhaps twenty thousand euros, but neither was confirmed. They declined to commit to a demo or follow-up date.",
+    "truth": {
+      "company": "Zenvoria Partners",
+      "seats": null,
+      "budget_eur": null,
+      "commitment_date": null,
+      "commitment": null
+    }
+  }
+]

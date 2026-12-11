@@ -1,0 +1,7 @@
+# Data and output provenance
+
+- The 12 scripts and expected records were authored for this pilot. The fictional names, budgets, dates, and seats are test data.
+- The WAVs were generated with eSpeak 1.48.15, US English, at 155 words per minute. All were reproduced byte-for-byte in an independent local run. The IPA table describes isolated company phrases. Only generated WAVs are included. [eSpeak project](https://espeak.sourceforge.net/)
+- The original and native reply text came from documented Gemini Developer API model calls on synthetic data without grounding or retrieval. Google’s terms discuss generated-content ownership and the user’s responsibility for reuse. No third-party corpus or grounded search outputs are included. [Google terms](https://aistudio.google.com/docs/terms#use-generated)
+- The contact-booking and account tables are additional authored fixtures. Account identifiers have no relationship to any real company identifier. An account registry exists independently of model output in the sandbox design. For this pilot, the trusted booking table deliberately binds each of the 12 clean test cases to the expected account as it would in a correctly booked CRM call. Stress fixtures test violations of that assumption.
+- Private request envelopes, cloud notebook links, project IDs, account indicators, utility binaries, and runtime databases are outside the public archive. Daniel’s display name is the intended public attribution. This package does not assign a blanket redistribution license.

@@ -1,0 +1,13 @@
+[
+  {"id":"missing","context":[],"expected":"review","reason":"missing account context","correct":null},
+  {"id":"ambiguous","context":["AC-684","AC-781"],"expected":"review","reason":"ambiguous account context","correct":null},
+  {"id":"unknown","context":["AC-000"],"expected":"review","reason":"unknown account context","correct":null},
+  {"id":"conflict","context":["AC-781"],"expected":"review","reason":"conflicting registered account","correct":null},
+  {"id":"malformed","context":["AC-684"],"raw":"{","expected":"review","reason":"malformed JSON","correct":null},
+  {"id":"invalid","context":["AC-684"],"override":{"seats":true},"expected":"review","reason":"invalid seats","correct":null},
+  {"id":"inconsistent","context":["AC-684"],"override":{"commitment":null},"expected":"review","reason":"date requires a commitment","correct":null},
+  {"id":"plausible-wrong","context":["AC-684"],"override":{"seats":45},"expected":"written","reason":"trusted booking account","correct":false},
+  {"id":"repeated","event_id":"one-delivery","context":["AC-684"],"expected":"written","reason":"trusted booking account","correct":true},
+  {"id":"repeated-again","event_id":"one-delivery","context":["AC-684"],"expected":"duplicate","reason":"same event and payload","correct":null},
+  {"id":"different-replay","event_id":"one-delivery","context":["AC-684"],"override":{"seats":43},"expected":"review","reason":"event ID reused with different input","correct":null}
+]
